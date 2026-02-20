@@ -1,0 +1,114 @@
+body{
+    margin:0;
+    font-family: 'Segoe UI', sans-serif;
+    background: lightpink;
+    color:#333;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+}
+
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+input, select{
+    padding:12px;
+    width:260px;
+    border-radius:25px;
+    border:none;
+    outline:none;
+    margin:5px;
+    box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:#ff4f9a;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+button:hover{
+    background:#e60073;
+}
+
+.jobs{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+    gap:30px;
+    padding:30px;
+}
+
+.job-card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+    min-height:220px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.job-title{
+    font-size:22px;
+    font-weight:bold;
+    color:#ff4f9a;
+    margin-bottom:10px;
+}
+
+.company{
+    font-weight:bold;
+    font-size:16px;
+}
+
+.category{
+    background:#ff4f9a;
+    color:white;
+    padding:6px 12px;
+    border-radius:15px;
+    font-size:13px;
+    margin-top:15px;
+}
+
+/* Modal */
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    justify-content:center;
+    align-items:center;
+}
+
+.modal-content{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    width:350px;
+    text-align:center;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    top:10px;
+    right:15px;
+    cursor:pointer;
+    font-size:20px;
+    font-weight:bold;
+}
